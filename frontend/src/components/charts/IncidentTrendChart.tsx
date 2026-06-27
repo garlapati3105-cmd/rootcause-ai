@@ -1,4 +1,4 @@
-import React from "react";
+import React, { memo } from "react";
 import {
   ResponsiveContainer,
   LineChart,
@@ -17,7 +17,7 @@ export interface IncidentTrendChartProps {
   data: IncidentTrendPoint[];
 }
 
-export const IncidentTrendChart: React.FC<IncidentTrendChartProps> = ({ data }) => {
+export const IncidentTrendChart: React.FC<IncidentTrendChartProps> = memo(({ data }) => {
   return (
     <div className="w-full h-[280px] select-none">
       <ResponsiveContainer width="100%" height="100%">
@@ -121,4 +121,6 @@ export const IncidentTrendChart: React.FC<IncidentTrendChartProps> = ({ data }) 
       </ResponsiveContainer>
     </div>
   );
-};
+});
+
+IncidentTrendChart.displayName = "IncidentTrendChart";

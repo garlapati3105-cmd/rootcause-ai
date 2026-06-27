@@ -1,0 +1,6 @@
+# CODEOWNERS
+# These owners will be the default reviewers for pull requests.
+
+*       @garlapati3105
+/backend/  @garlapati3105
+/frontend/ @garlapati3105

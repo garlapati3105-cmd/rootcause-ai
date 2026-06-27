@@ -1,0 +1,71 @@
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: System Startup: Checking database configuration...
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: Database tables verified/created successfully.
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Initializing database tables seed sequence...
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Successfully seeded SQLite database with 10 incidents and diagnostic metrics.
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_ab616b191c70] START: GET /health
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_ab616b191c70] END: GET /health - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: System Shutdown: Cleaning up connections.
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: System Startup: Checking database configuration...
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: Database tables verified/created successfully.
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Initializing database tables seed sequence...
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Database already contains 10 records. Skipping seed.
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_5ab1b3b6dcb5] START: GET /api/incidents
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_5ab1b3b6dcb5] END: GET /api/incidents - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/incidents "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_634ea901aa32] START: POST /api/incidents
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_634ea901aa32] END: POST /api/incidents - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: POST http://testserver/api/incidents "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_9e7b89fa1002] START: GET /api/incidents
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_9e7b89fa1002] END: GET /api/incidents - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/incidents "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_412319ece942] START: GET /api/incidents/INC-8E93
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_412319ece942] END: GET /api/incidents/INC-8E93 - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/incidents/INC-8E93 "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_fc622835fa58] START: DELETE /api/incidents/INC-8E93
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_fc622835fa58] END: DELETE /api/incidents/INC-8E93 - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: DELETE http://testserver/api/incidents/INC-8E93 "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_4038142fe208] START: GET /api/incidents
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_4038142fe208] END: GET /api/incidents - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/incidents "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: System Shutdown: Cleaning up connections.
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: System Startup: Checking database configuration...
+[2026-06-26 11:42:18] [INFO] [rootcause] [main]: Database tables verified/created successfully.
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Initializing database tables seed sequence...
+[2026-06-26 11:42:18] [INFO] [rootcause] [seed]: Database already contains 10 records. Skipping seed.
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_458f3b5af533] START: POST /api/incidents
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_458f3b5af533] END: POST /api/incidents - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: POST http://testserver/api/incidents "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_beaeab307459] START: POST /api/analyze
+[2026-06-26 11:42:18] [INFO] [rootcause] [mock_provider]: MockProvider: Ingesting incident log patterns...
+[2026-06-26 11:42:18] [INFO] [rootcause] [hindsight_adapter]: HindsightAdapter: Querying vector indexes...
+[2026-06-26 11:42:18] [INFO] [rootcause] [cascadeflow_adapter]: CascadeflowAdapter: Executing model router logic...
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_beaeab307459] END: POST /api/analyze - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [httpx] [_client]: HTTP Request: POST http://testserver/api/analyze "HTTP/1.1 200 OK"
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_2b42016f7ded] START: POST /api/save
+[2026-06-26 11:42:18] [INFO] [rootcause] [logging]: [req_2b42016f7ded] END: POST /api/save - Status 200 - Took 0ms
+[2026-06-26 11:42:18] [INFO] [rootcause] [memory_task]: Background Tasks: Initiating memory indexing for Incident 'INC-BC8F'...
+[2026-06-26 11:42:19] [INFO] [rootcause] [memory_task]: Background Tasks: Completed vector index updates. Memory of 'INC-BC8F' successfully updated.
+[2026-06-26 11:42:19] [INFO] [rootcause] [report_task]: Background Tasks: Starting report compilation for Incident 'INC-BC8F' (format: md)...
+[2026-06-26 11:42:19] [INFO] [rootcause] [report_task]: Background Tasks: Completed report compilation for Incident 'INC-BC8F'. Available for SRE download.
+[2026-06-26 11:42:19] [INFO] [httpx] [_client]: HTTP Request: POST http://testserver/api/save "HTTP/1.1 200 OK"
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_d425727d9d8a] START: GET /api/incidents/INC-BC8F
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_d425727d9d8a] END: GET /api/incidents/INC-BC8F - Status 200 - Took 0ms
+[2026-06-26 11:42:19] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/incidents/INC-BC8F "HTTP/1.1 200 OK"
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: System Shutdown: Cleaning up connections.
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: System Startup: Checking database configuration...
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: Database tables verified/created successfully.
+[2026-06-26 11:42:19] [INFO] [rootcause] [seed]: Initializing database tables seed sequence...
+[2026-06-26 11:42:19] [INFO] [rootcause] [seed]: Database already contains 10 records. Skipping seed.
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_b999e0294830] START: GET /api/runtime
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_b999e0294830] END: GET /api/runtime - Status 200 - Took 0ms
+[2026-06-26 11:42:19] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/runtime "HTTP/1.1 200 OK"
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: System Shutdown: Cleaning up connections.
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: System Startup: Checking database configuration...
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: Database tables verified/created successfully.
+[2026-06-26 11:42:19] [INFO] [rootcause] [seed]: Initializing database tables seed sequence...
+[2026-06-26 11:42:19] [INFO] [rootcause] [seed]: Database already contains 10 records. Skipping seed.
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_e2f7837500d9] START: GET /api/memory
+[2026-06-26 11:42:19] [INFO] [rootcause] [logging]: [req_e2f7837500d9] END: GET /api/memory - Status 200 - Took 0ms
+[2026-06-26 11:42:19] [INFO] [httpx] [_client]: HTTP Request: GET http://testserver/api/memory "HTTP/1.1 200 OK"
+[2026-06-26 11:42:19] [INFO] [rootcause] [main]: System Shutdown: Cleaning up connections.

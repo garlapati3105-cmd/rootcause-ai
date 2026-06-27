@@ -1,0 +1,13 @@
+Analyze the following incident logs and context:
+
+Incident Title: {title}
+Service: {service}
+Environment: {environment}
+Severity: {severity}
+Tags: {tags}
+
+Logs / Stack Trace:
+{logs}
+
+Please return the analysis in JSON format conforming to this JSON schema:
+{json_schema}
